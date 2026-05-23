@@ -1,0 +1,6 @@
+{
+  "Name": "FXRateBot",
+  "ProjectType": "Process",
+  "Description": "An automated RPA bot that extracts Historical Foreign Exchange Rates for USD, GBP, SGD, JPY, and EUR from the Bank of Thailand website (December 2024), exports the data into a grouped Excel report (Exchange_Rate.xlsx), and delivers it via Outlook email. All configurations including URL, currencies, date range, output path, and email recipients are managed dynamically through an external Config.xlsx file. Developed by Yanisa Kongchanakul.",
+  "MainFile": "Main.xaml"
+}
