@@ -126,15 +126,7 @@ Example
 
 Each sheet contains: **Period**, **Buying Rates Sight Bill**, **Buying Rates Transfer**, **Average Selling Rates**
 
----
 
-## Technical Highlights
-
-- **Dynamic configuration** — all parameters (URL, currencies, dates, email) loaded from external Config file, zero hardcoding
-- **React DatePicker workaround** — uses JavaScript injection via `Inject JS Script` activity to set dates on React-based date inputs
-- **Robust chip removal** — While loop with Check App State dynamically removes all default selected currencies before re-selecting
-- **Structured logging** — Info/Fatal log levels with timestamps throughout all workflows
-- **Separation of concerns** — scraping, writing, and orchestration are cleanly separated into 3 workflows
 
 
 
